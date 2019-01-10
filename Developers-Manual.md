@@ -174,7 +174,7 @@ axes:
     increment: number
 ```
 
-`minimum` is the axis data at index `0` and increment is added to `minimum` for each index. The data point is calculated with `minimum + (index * increment)` where `index` starts at 0.
+`minimum` is the axis data at index `0` and increment is added to `minimum` for each index. The data point is calculated using `minimum + (index * increment)` where `index` starts at 0.
 
 # Adding PIDs
 
