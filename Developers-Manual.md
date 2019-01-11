@@ -199,5 +199,5 @@ pids:
 Supported `unit`s:
 * temp_celsius
 
-`formula` is used to translate response bytes to a human-readable number. Depending on how many bytes are in the response, `a`, `b`, and `c` are available as variables, representing bytes 1, 2, and 3 respectively.
+`formula` is used to translate response bytes to a human-readable number. Depending on how many bytes are in the response, `a`, `b`, and `c` are available as variables, representing bytes 1, 2, and 3 of the response respectively.
 
