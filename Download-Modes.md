@@ -4,5 +4,5 @@
 
 
 ## Mazda23
-1. Authenticates through SecurityAccess using MazdaAuth
+1. Authenticates with SecurityAccess using MazdaAuth
 2. Downloads using ReadMemoryByAddress (UDS SID $23)
