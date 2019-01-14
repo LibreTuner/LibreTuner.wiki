@@ -1,5 +1,5 @@
 # Getting started
-After launching LibreTuner, you will be prompted with a setup dialog. This is where you will select the platform and data link to use for this session. You can get back to the dialog at a later time from `Tools > Run Setup`. Be sure to install any drivers and connect your PassThru device before launching LibreTuner. If no data link is selected, diagnostics, datalogging, downloading, and reprogramming will be unavailable. You will, however, be able to modify and create tunes from existing ROMS and analyze previous datalogs.
+After launching LibreTuner, you will be prompted with a setup dialog. This is where you will select the platform and data link to use for this session. You can get back to the dialog at a later time from the bottom right toolbar. Be sure to install any drivers and connect your PassThru device before launching LibreTuner. If no data link is selected, diagnostics, datalogging, downloading, and reprogramming will be unavailable. You will, however, be able to modify and create tunes from existing ROMS and analyze previous datalogs.
 
 # Downloading
 
